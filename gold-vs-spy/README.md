@@ -45,4 +45,4 @@ Flask and Jinja render the dashboard, Bootstrap handles the layout, and Chart.js
 
 Equibles also offers ETF and options data, company financials, SEC filings, and earnings call transcripts. I’m planning to explore those transcripts in a follow-up project that compares what management says from one quarter to the next.
 
-If you’d like to try the API for your own project, [check out Equibles](https://equibles.com/?ref=ADNAN10). This is an affiliate link. I may earn a commission if you make a purchase through it.
+If you’d like to try the API for your own project, [check out Equibles](https://equibles.com/?ref=ADNAN10). This is an affiliate link. You will get 10% OFF if you use this link and I may earn a commission if you make a purchase through it.
