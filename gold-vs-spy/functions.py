@@ -111,7 +111,7 @@ def call_ohlc(ticker: str) -> list[dict]:
 
     api_key = os.getenv("API_KEY")
     if not api_key:
-        raise RuntimeError("Set EQUIBLES_API_KEY in .env")
+        raise RuntimeError("Set API_KEY in .env")
 
     response = requests.get(
         f"{BASE_URL}/stocks/{ticker}/prices",

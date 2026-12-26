@@ -24,7 +24,7 @@ In the Dec 23, 2026 snapshot, GLD rose on **5 of 15** SPY selloff days in the av
 2. Create a `.env` file next to `app.py` and add your API key. Keep this file out of version control.
 
    ```dotenv
-   EQUIBLES_API_KEY=your_api_key_here
+   API_KEY=your_api_key_here
    ```
 
 3. Start Flask.
